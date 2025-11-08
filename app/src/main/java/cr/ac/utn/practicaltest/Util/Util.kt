@@ -1,10 +1,12 @@
-package Util
+package cr.ac.utn.practicaltest
+
+import cr.ac.utn.practicaltest.R
 
 import android.app.AlertDialog
 import android.content.Context
+
 import android.content.DialogInterface
 import android.content.Intent
-import cr.ac.utn.census.R
 import java.text.SimpleDateFormat
 import java.time.LocalDate
 import java.time.LocalDateTime
@@ -51,20 +53,22 @@ class Util {
             }
         }
 
-        fun showDialogCondition(context: Context, questionText: String, callback: () ->  Unit){
+        fun showDialogCondition(context: Context, questionText: String, callback: () -> Unit) {
             val dialogBuilder = AlertDialog.Builder(context)
             dialogBuilder.setMessage(questionText)
                 .setCancelable(false)
-                .setPositiveButton(context.getString(R.string.TextYes), DialogInterface.OnClickListener{
-                        dialog, id -> callback()
-                })
-                .setNegativeButton(context.getString(R.string.TextNo), DialogInterface.OnClickListener {
-                        dialog, id -> dialog.cancel()
-                })
+                .setPositiveButton(context.getString(R.string.TextYes)) { dialog, _ ->
+                    callback()
+                }
+                .setNegativeButton(context.getString(R.string.TextNo)) { dialog, _ ->
+                    dialog.cancel()
+                }
 
             val alert = dialogBuilder.create()
             alert.setTitle(context.getString(R.string.TextTitleDialogQuestion))
             alert.show()
         }
+
+
     }
 }

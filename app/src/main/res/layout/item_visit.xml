@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="10dp"
+    android:orientation="vertical"
+    android:background="@android:color/white"
+    android:elevation="4dp">
+
+    <!-- Nombre del visitante -->
+    <TextView
+        android:id="@+id/txtVisitorName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Visitor Name"
+        android:textSize="18sp"
+        android:textStyle="bold"/>
+
+    <!-- Nombre del residente -->
+    <TextView
+        android:id="@+id/txtResidentName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Resident Name"
+        android:textSize="16sp"/>
+
+    <!-- Fecha y hora -->
+    <TextView
+        android:id="@+id/txtVisitDateHour"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Fecha / Hora"
+        android:textSize="14sp"
+        android:textColor="#666"/>
+
+</LinearLayout>
