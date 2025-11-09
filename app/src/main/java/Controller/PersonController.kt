@@ -5,6 +5,9 @@ import Data.MemoryDataManager
 import Entity.Person
 import android.content.Context
 import cr.ac.utn.practicaltest.R
+import android.view.View
+import Controller.PersonController
+import android.view.MenuItem
 
 class PersonController {
     private var dataManager: IDataManager = MemoryDataManager
